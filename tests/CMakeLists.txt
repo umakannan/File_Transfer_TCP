@@ -1,0 +1,11 @@
+add_executable(test_checksum test_checksum.cpp)
+target_link_libraries(test_checksum filetransfer_common)
+add_test(NAME test_checksum COMMAND test_checksum)
+
+add_executable(test_file_handler test_file_handler.cpp)
+target_link_libraries(test_file_handler filetransfer_common)
+add_test(NAME test_file_handler COMMAND test_file_handler)
+
+add_executable(test_protocol test_protocol.cpp)
+target_link_libraries(test_protocol filetransfer_common)
+add_test(NAME test_protocol COMMAND test_protocol)
